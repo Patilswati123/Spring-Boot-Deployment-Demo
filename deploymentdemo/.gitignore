@@ -1,0 +1,11 @@
+.mvn/
+mvnw
+mvnw.cmd
+target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.env
+.DS_Store
